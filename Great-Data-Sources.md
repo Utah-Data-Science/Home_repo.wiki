@@ -4,7 +4,7 @@
 | AWS S3                                     | metasource                               |                                                        | https://aws.amazon.com/public-datasets/                       |
 | wikimedia                                  |                                          |                                                        | https://dumps.wikimedia.org/                                  |
 | data.gov                                   | metasource                               |                                                        | https://www.data.gov/open-gov/                                |
-|                                            |                                          |                                                        |                                                               |
+| BigML Blog Data List                       | meta-metasource                          |                                                        | https://blog.bigml.com/list-of-public-data-sources-fit-for-machine-learning/          |
 |                                            |                                          |                                                        |                                                               |
 | Structured                                 |                                          |                                                        |                                                               |
 | University of Irvine Machine Learning sets | metasource                               | 360 sets, labelled for intended use (clustering, etc.) | http://archive.ics.uci.edu/ml/index.html                      |
